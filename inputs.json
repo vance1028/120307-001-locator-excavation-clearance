@@ -1,0 +1,193 @@
+{
+  "tracks": [
+    {
+      "id": "o1",
+      "unit": "old",
+      "boot": "a1",
+      "frame": "f0",
+      "x": [
+        10,
+        19
+      ],
+      "depth": [
+        2,
+        4
+      ],
+      "seq": 6
+    },
+    {
+      "id": "n1",
+      "unit": "new",
+      "boot": "b",
+      "frame": "global",
+      "x": [
+        16,
+        23
+      ],
+      "depth": [
+        3,
+        4
+      ],
+      "seq": 1
+    },
+    {
+      "id": "o2",
+      "unit": "old",
+      "boot": "a2",
+      "frame": "f1",
+      "x": [
+        8,
+        15
+      ],
+      "depth": [
+        2,
+        4
+      ],
+      "seq": 1
+    },
+    {
+      "id": "o0",
+      "unit": "old",
+      "boot": "a1",
+      "frame": "f0",
+      "x": [
+        10,
+        13
+      ],
+      "depth": [
+        2,
+        3
+      ],
+      "seq": 3
+    }
+  ],
+  "frames": [
+    {
+      "id": "f0",
+      "shift": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "f1",
+      "shift": [
+        14,
+        16
+      ]
+    }
+  ],
+  "proofs": [
+    {
+      "id": "t1",
+      "x": [
+        17,
+        18
+      ],
+      "depth": [
+        3,
+        3
+      ],
+      "side": "top"
+    },
+    {
+      "id": "t2",
+      "x": [
+        20,
+        21
+      ],
+      "depth": [
+        2,
+        3
+      ],
+      "side": "north"
+    }
+  ],
+  "works": [
+    {
+      "id": "A",
+      "span": [
+        11,
+        14
+      ],
+      "depth": [
+        0,
+        1
+      ],
+      "mode": "hand"
+    },
+    {
+      "id": "B",
+      "span": [
+        17,
+        23
+      ],
+      "depth": [
+        0,
+        4
+      ],
+      "mode": "excavate"
+    },
+    {
+      "id": "C",
+      "span": [
+        30,
+        33
+      ],
+      "depth": [
+        0,
+        2
+      ],
+      "mode": "excavate"
+    }
+  ],
+  "permits": [
+    {
+      "id": "p1",
+      "kind": "offline",
+      "work": "A",
+      "until": 25
+    },
+    {
+      "id": "p2",
+      "kind": "restrict",
+      "span": [
+        17,
+        19
+      ],
+      "at": 17
+    },
+    {
+      "id": "p3",
+      "kind": "returned",
+      "for": "p1",
+      "at": 21
+    }
+  ],
+  "active": [
+    {
+      "kind": "held",
+      "permit": "p1",
+      "site": "hand-team",
+      "at": 12
+    },
+    {
+      "kind": "start",
+      "work": "A",
+      "permit": "p1",
+      "at": 14
+    },
+    {
+      "kind": "asked",
+      "span": [
+        12,
+        14
+      ],
+      "depth": [
+        0,
+        1
+      ],
+      "at": 18
+    }
+  ]
+}
